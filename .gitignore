@@ -28,3 +28,37 @@ blob-report/
 # Temporary files
 *.tmp
 *.bak
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Authentication and browser session data
+playwright/.auth/
+.auth/
+storageState.json
+auth.json
+
+# Playwright generated reports and results
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Debugging artifacts
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/

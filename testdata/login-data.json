@@ -1,0 +1,15 @@
+
+{
+  "blankCredentials": {
+    "email": "",
+    "password": ""
+  },
+  "invalidCredentials": {
+    "email": "invalid@example.com",
+    "password": "WrongPassword123"
+  },
+  "invalidEmail": {
+    "email": "invalid-email",
+    "password": "TestPassword123"
+  }
+}

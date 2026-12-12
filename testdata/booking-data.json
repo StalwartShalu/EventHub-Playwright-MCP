@@ -1,0 +1,15 @@
+
+{
+  "validBooking": {
+    "customerName": "Test User",
+    "email": "test.user@example.com",
+    "phone": "9876543210",
+    "ticketQuantity": 2
+  },
+  "invalidBooking": {
+    "customerName": "",
+    "email": "invalid-email",
+    "phone": "",
+    "ticketQuantity": 0
+  }
+}
