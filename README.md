@@ -37,14 +37,13 @@ The primary objective is to explore how MCP enables AI clients to perform browse
 
 ## 4. Technology Stack
 
-| Technology | Purpose |
-| Playwright MCP | Browser interaction through MCP |
-| Model Context Protocol | Communication between AI client and MCP server |
-| GitHub Copilot | AI client |
-| Visual Studio Code | Development environment |
-| Node.js | MCP server runtime |
-| Git | Version control |
-| GitHub | Project repository |
+Playwright MCP -	Browser interaction through MCP
+Model Context Protocol - Communication between AI client and MCP server
+GitHub Copilot - AI client
+Visual Studio Code - Development environment
+Node.js - MCP server runtime
+Git - Version control
+GitHub - Project repository
 
 ## 5. Project Scope
 
